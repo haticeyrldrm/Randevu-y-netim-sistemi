@@ -1,0 +1,15 @@
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\bin\Debug\net8.0\ePointmentServer.Application.deps.json
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\bin\Debug\net8.0\ePointmentServer.Application.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\bin\Debug\net8.0\ePointmentServer.Application.pdb
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.csproj.AssemblyReference.cache
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.AssemblyInfoInputs.cache
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.AssemblyInfo.cs
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.csproj.CoreCompileInputs.cache
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\refint\ePointmentServer.Application.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointmentServer.Application.pdb
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ref\ePointmentServer.Application.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\bin\Debug\net8.0\ePointmentServer.Domain.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\bin\Debug\net8.0\ePointmentServer.Domain.pdb
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Application\obj\Debug\net8.0\ePointme.B73227ED.Up2Date

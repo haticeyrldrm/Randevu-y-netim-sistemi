@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ePointmentServer",
+    "\\ePointmentServer\\ePointmentServer.Domain",
+    "\\ePointmentServer\\ePointmentServer.Domain\\Entities",
+    "\\ePointmentServer\\ePointmentServer.Domain\\Enums",
+    "\\ePointmentServer\\ePointmentServer.Domain\\obj",
+    "\\ePointmentServer\\ePointmentServer.Infrastructure",
+    "\\ePointmentServer\\ePointmentServer.Infrastructure\\Configurations",
+    "\\ePointmentServer\\ePointmentServer.Infrastructure\\Repositories",
+    "\\ePointmentServer\\ePointmentServer.Infrastructure\\Services"
+  ],
+  "SelectedNode": "\\ePointmentServer\\ePointmentServer.Infrastructure\\DependencyInjection.cs",
+  "PreviewInSolutionExplorer": false
+}

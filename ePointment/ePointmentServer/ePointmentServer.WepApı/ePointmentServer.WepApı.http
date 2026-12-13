@@ -1,0 +1,6 @@
+@ePointmentServer.WepApı_HostAddress = http://localhost:5015
+
+GET {{ePointmentServer.WepApı_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,12 @@
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\bin\Debug\net8.0\ePointmentServer.Domain.deps.json
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\bin\Debug\net8.0\ePointmentServer.Domain.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\bin\Debug\net8.0\ePointmentServer.Domain.pdb
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.csproj.AssemblyReference.cache
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.AssemblyInfoInputs.cache
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.AssemblyInfo.cs
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\refint\ePointmentServer.Domain.dll
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ePointmentServer.Domain.pdb
+C:\Users\Hatice\Desktop\ePointment\ePointmentServer\ePointmentServer.Domain\obj\Debug\net8.0\ref\ePointmentServer.Domain.dll

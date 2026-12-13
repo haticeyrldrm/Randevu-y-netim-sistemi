@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "ePointmentServer.WepAp\u0131.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "Api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ePointmentServer.Application.Features.Auth.Login.LoginCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
